@@ -8,8 +8,6 @@
 
 **Chuyển đổi số Giáo dục toàn diện** · Comprehensive digital transformation for education.
 
-We build **Vloom**, our family of learning platforms, and the tools around it.
-
 ## Contact
 
 |  |  |
