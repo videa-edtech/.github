@@ -1,0 +1,11 @@
+{
+	"name": "videa-edtech-github-scripts",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"banner": "bun banner.ts"
+	},
+	"dependencies": {
+		"fontkit": "^2.0.4"
+	}
+}
